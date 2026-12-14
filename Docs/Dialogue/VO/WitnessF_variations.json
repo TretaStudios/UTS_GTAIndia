@@ -1,0 +1,18 @@
+{
+  "title": "Witness female (Kriti, fearful)",
+  "voice_id": "49QFhMCjH5UKXIZ8gs7u",
+  "model": "eleven_v3",
+  "stability": 0.5,
+  "speed": 1.0,
+  "out_dir": "Saved/VO_Review/WitnessF",
+  "lines": [
+    {
+      "id": "Wit_Cower",
+      "roman": "Bachao! Koi bachao!",
+      "takes": {
+        "A": "[young woman, screaming, afraid] बचाओ! कोई बचाओ!",
+        "B": "[young woman, terrified, crying out] बचाओ! कोई बचाओ!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "title": "Gang allies (Tukya, eleven_v3) - pick A or B per line (Gang_Forget already picked)",
+  "voice_id": "i8poXNEuNSxv1iFNrrq3",
+  "model": "eleven_v3",
+  "stability": 0.5,
+  "speed": 1.0,
+  "out_dir": "Saved/VO_Review/Gang",
+  "lines": [
+    {
+      "id": "Gang_CoverFire",
+      "roman": "Cover de raha hoon!",
+      "takes": {
+        "A": "[Marathi accent, shouting] कवर दे रहा हूँ!",
+        "B": "[Marathi accent, urgent, tough] कवर दे रहा हूँ!"
+      }
+    },
+    {
+      "id": "Gang_Grudge",
+      "roman": "Haath kaise lagaya be, kamine?!",
+      "takes": {
+        "A": "[Marathi accent, angry] हाथ कैसे लगाया बे, कमीने?!",
+        "B": "[Marathi accent, low, menacing] हाथ कैसे लगाया बे, कमीने?!"
+      }
+    },
+    {
+      "id": "Gang_BhaiAttacked",
+      "roman": "Bhai pe haath?! Khatam karo is saale ko!",
+      "takes": {
+        "A": "[Marathi accent, furious, shouting] भाई पे हाथ?! ख़त्म करो इस साले को!",
+        "B": "[Marathi accent, shocked then furious] भाई पे हाथ?! ख़त्म करो इस साले को!"
+      }
+    },
+    {
+      "id": "Gang_ZoneClear",
+      "roman": "Saaf hai, aage chalo!",
+      "takes": {
+        "A": "[Marathi accent, relieved, loud] साफ़ है, आगे चलो!",
+        "B": "[Marathi accent, confident, commanding] साफ़ है, आगे चलो!"
+      }
+    },
+    {
+      "id": "Gang_Reloading",
+      "roman": "Goli bhar raha hoon, cover de!",
+      "takes": {
+        "A": "[Marathi accent, tense, shouting] गोली भर रहा हूँ, कवर दे!",
+        "B": "[Marathi accent, hurried] गोली भर रहा हूँ... कवर दे!"
+      }
+    },
+    {
+      "id": "Gang_CopDown",
+      "roman": "Ek gaya, saala!",
+      "takes": {
+        "A": "[Marathi accent, triumphant] एक गया, साला!",
+        "B": "[Marathi accent, cocky] एक गया, साला!"
+      }
+    },
+    {
+      "id": "Gang_Reinforcements",
+      "roman": "Saale aur aa rahe hain!",
+      "takes": {
+        "A": "[Marathi accent, alarmed, shouting] साले और आ रहे हैं!",
+        "B": "[Marathi accent, tense warning] साले और आ रहे हैं!"
+      }
+    },
+    {
+      "id": "Gang_FriendlyFire_1",
+      "roman": "Abey ullu ke patthe! Apne aadmi pe chala raha hai?",
+      "takes": {
+        "A": "[Marathi accent, shocked, angry] अबे उल्लू के पट्ठे! अपने आदमी पे चला रहा है?",
+        "B": "[Marathi accent, annoyed] अबे उल्लू के पट्ठे! अपने आदमी पे चला रहा है?"
+      }
+    },
+    {
+      "id": "Gang_FriendlyFire_2",
+      "roman": "Dekh ke, bhai! Main tere saath hoon!",
+      "takes": {
+        "A": "[Marathi accent, alarmed, pleading] देख के, भाई! मैं तेरे साथ हूँ!",
+        "B": "[Marathi accent, irritated] देख के, भाई! मैं तेरे साथ हूँ!"
+      }
+    },
+    {
+      "id": "Gang_FriendlyFire_3",
+      "roman": "Haath sambhal ke!",
+      "takes": {
+        "A": "[Marathi accent, sharp] हाथ संभल के!",
+        "B": "[Marathi accent, low warning] हाथ संभल के!"
+      }
+    }
+  ]
+}

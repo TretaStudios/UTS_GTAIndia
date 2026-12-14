@@ -1,0 +1,130 @@
+{
+  "title": "Havaldar (Tukaram, 1.1x) - Cop_LeaveChowki already picked",
+  "voice_id": "9K2UKMcmIbg94SvrWWlu",
+  "model": "eleven_v3",
+  "stability": 0.5,
+  "speed": 1.1,
+  "out_dir": "Saved/VO_Review/Havaldar",
+  "lines": [
+    {
+      "id": "Cop_Suspicious",
+      "roman": "Ae, idhar aa!",
+      "takes": {
+        "A": "[thick Marathi accent, Mumbai police havaldar, gruff, commanding] ए, इधर आ!",
+        "B": "[thick Marathi accent, Mumbai police havaldar, suspicious, calling out] ए, इधर आ!"
+      }
+    },
+    {
+      "id": "Cop_SeenCrime",
+      "roman": "Police! Ruk wahin!",
+      "takes": {
+        "A": "[thick Marathi accent, Mumbai police havaldar, loud command] पुलिस! रुक वहीं!",
+        "B": "[thick Marathi accent, Mumbai police havaldar, alarmed, shouting] पुलिस! रुक वहीं!"
+      }
+    },
+    {
+      "id": "Cop_Question",
+      "roman": "Kahan se aa raha hai? Kirana wale ke yahan tha kya?",
+      "takes": {
+        "A": "[thick Marathi accent, Mumbai police havaldar, suspicious, probing] कहाँ से आ रहा है? किराना वाले के यहाँ था क्या?",
+        "B": "[thick Marathi accent, Mumbai police havaldar, stern, slow] कहाँ से आ रहा है? किराना वाले के यहाँ था क्या?"
+      }
+    },
+    {
+      "id": "Cop_Deny",
+      "roman": "Kuch nahi kiya? Dekhte hain…",
+      "takes": {
+        "A": "[thick Marathi accent, Mumbai police havaldar, doubtful] कुछ नहीं किया? देखते हैं...",
+        "B": "[thick Marathi accent, Mumbai police havaldar, sarcastic] कुछ नहीं किया? देखते हैं..."
+      }
+    },
+    {
+      "id": "Cop_Bribed",
+      "roman": "Hmm… theek hai. Aaj maine kuch nahi dekha. Nikal.",
+      "takes": {
+        "A": "[thick Marathi accent, Mumbai police havaldar, smug, low] हम्म... ठीक है। आज मैंने कुछ नहीं देखा। निकल।",
+        "B": "[thick Marathi accent, Mumbai police havaldar, greedy, satisfied] हम्म... ठीक है। आज मैंने कुछ नहीं देखा। निकल।"
+      }
+    },
+    {
+      "id": "Cop_NoMoney",
+      "roman": "Jeb khaali hai? Toh seedha khada reh!",
+      "takes": {
+        "A": "[thick Marathi accent, Mumbai police havaldar, mocking, harsh] जेब ख़ाली है? तो सीधा खड़ा रह!",
+        "B": "[thick Marathi accent, Mumbai police havaldar, angry] जेब ख़ाली है? तो सीधा खड़ा रह!"
+      }
+    },
+    {
+      "id": "Cop_Warn1",
+      "roman": "Chal, jaa. Dobara dikha toh andar.",
+      "takes": {
+        "A": "[thick Marathi accent, Mumbai police havaldar, stern, tired] चल, जा। दोबारा दिखा तो अंदर।",
+        "B": "[thick Marathi accent, Mumbai police havaldar, warning, low] चल, जा। दोबारा दिखा तो अंदर।"
+      }
+    },
+    {
+      "id": "Cop_Warn2",
+      "roman": "Phir se tu? Aakhri baar bol raha hoon — nikal yahan se!",
+      "takes": {
+        "A": "[thick Marathi accent, Mumbai police havaldar, angry] फिर से तू? आख़िरी बार बोल रहा हूँ... निकल यहाँ से!",
+        "B": "[thick Marathi accent, Mumbai police havaldar, fed up, shouting] फिर से तू? आख़िरी बार बोल रहा हूँ... निकल यहाँ से!"
+      }
+    },
+    {
+      "id": "Cop_IgnoredCall",
+      "roman": "Ae! Sunai nahi deta kya?",
+      "takes": {
+        "A": "[thick Marathi accent, Mumbai police havaldar, angry shout] ए! सुनाई नहीं देता क्या?",
+        "B": "[thick Marathi accent, Mumbai police havaldar, irritated] ए! सुनाई नहीं देता क्या?"
+      }
+    },
+    {
+      "id": "Cop_Takedown",
+      "roman": "Bahut ho gaya. Ab toh tu gaya!",
+      "takes": {
+        "A": "[thick Marathi accent, Mumbai police havaldar, threatening] बहुत हो गया। अब तो तू गया!",
+        "B": "[thick Marathi accent, Mumbai police havaldar, furious] बहुत हो गया। अब तो तू गया!"
+      }
+    },
+    {
+      "id": "Cop_Chase",
+      "roman": "Ruk! Ruk ja, saale!",
+      "takes": {
+        "A": "[thick Marathi accent, Mumbai police havaldar, shouting, running, out of breath] रुक! रुक जा, साले!",
+        "B": "[thick Marathi accent, Mumbai police havaldar, angry, running] रुक! रुक जा, साले!"
+      }
+    },
+    {
+      "id": "Cop_Search",
+      "roman": "Kahan gaya… yahin kahin hoga.",
+      "takes": {
+        "A": "[thick Marathi accent, Mumbai police havaldar, muttering, searching] कहाँ गया... यहीं कहीं होगा।",
+        "B": "[thick Marathi accent, Mumbai police havaldar, suspicious, quiet] कहाँ गया... यहीं कहीं होगा।"
+      }
+    },
+    {
+      "id": "Cop_GiveUp",
+      "roman": "Bhaag gaya. Agli baar nahi bachega.",
+      "takes": {
+        "A": "[thick Marathi accent, Mumbai police havaldar, disgusted, winded] भाग गया। अगली बार नहीं बचेगा।",
+        "B": "[thick Marathi accent, Mumbai police havaldar, annoyed, muttering] भाग गया। अगली बार नहीं बचेगा।"
+      }
+    },
+    {
+      "id": "Cop_Arrest",
+      "roman": "Chal, thane chal!",
+      "takes": {
+        "A": "[thick Marathi accent, Mumbai police havaldar, triumphant, gruff] चल, थाने चल!",
+        "B": "[thick Marathi accent, Mumbai police havaldar, stern] चल, थाने चल!"
+      }
+    },
+    {
+      "id": "Cop_Dispatch",
+      "roman": "Phone aaya hai. Chalo, dekhta hoon kya hua.",
+      "takes": {
+        "A": "[thick Marathi accent, Mumbai police havaldar, hurried] फ़ोन आया है। चलो, देखता हूँ क्या हुआ।",
+        "B": "[thick Marathi accent, Mumbai police havaldar, tired, hurried] फ़ोन आया है। चलो, देखता हूँ क्या हुआ।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Police guards (Raunak M) - Cop_Shout already picked",
+  "voice_id": "BkueYlteGtCqHILZlONN",
+  "model": "eleven_v3",
+  "stability": 0.5,
+  "speed": 1.0,
+  "out_dir": "Saved/VO_Review/PoliceGuard",
+  "lines": [
+    {
+      "id": "Cop_Combat",
+      "roman": "Police pe haath uthata hai? Maaro isko!",
+      "takes": {
+        "A": "[Bollywood comedian style, Mumbai Bambaiya accent, no laughing, outraged, exaggerated] पुलिस पे हाथ उठाता है? मारो इसको!",
+        "B": "[Bollywood comedian style, Mumbai Bambaiya accent, no laughing, mock-angry, rubbery pitch] पुलिस पे हाथ उठाता है? मारो इसको!"
+      }
+    },
+    {
+      "id": "Cop_DrawGun",
+      "roman": "Haath upar! Warna goli maar dunga!",
+      "takes": {
+        "A": "[Bollywood comedian style, Mumbai Bambaiya accent, no laughing, shouting, nervous bravado] हाथ ऊपर! वरना गोली मार दूँगा!",
+        "B": "[Bollywood comedian style, Mumbai Bambaiya accent, no laughing, exaggerated, shaky] हाथ ऊपर! वरना गोली मार दूँगा!"
+      }
+    },
+    {
+      "id": "Cop_OfficerHit",
+      "roman": "Arre! Pakdo isko!",
+      "takes": {
+        "A": "[Bollywood comedian style, Mumbai Bambaiya accent, no laughing, alarmed shout] अरे! पकड़ो इसको!",
+        "B": "[Bollywood comedian style, Mumbai Bambaiya accent, no laughing, panicked] अरे! पकड़ो इसको!"
+      }
+    }
+  ]
+}

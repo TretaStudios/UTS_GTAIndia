@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	GTAIndia Android manifest fix: removes the "Permission Required: Storage" startup block.
+
+	Why: in Development builds UE always lists WRITE_EXTERNAL_STORAGE as a startup permission
+	(UEDeployAndroid.cs: StartupPermissions, "Configuration != Shipping || !bUseExternalFilesDir").
+	On Android 11+ (and fully on 13+) that permission can no longer be granted, so the splash screen
+	sends you to App Settings where there is no Storage switch to turn on.
+
+	What this does (same idea as the "Easy Fix Android Permission" Fab plugin):
+	  1. Removes the StartupPermissions meta-data, so the splash screen no longer blocks on storage.
+	  2. Limits the legacy storage permissions to Android 12L and lower (maxSdkVersion 32).
+	Files go to the app's own folder instead (bUseExternalFilesDir=True in DefaultEngine.ini,
+	/sdcard/Android/data/<package>/files), which needs no permission on any Android version.
+	The OBB in /sdcard/Android/obb/<package>/ is also readable without a permission.
+
+	BP equivalent: none - this is a packaging-time manifest edit (Unreal Plugin Language), registered
+	in GTAIndia.Build.cs for Android targets only.
+-->
+<root xmlns:android="http://schemas.android.com/apk/res/android">
+	<init>
+		<log text="GTAIndia UPL: removing storage startup permission (Android 13+ fix)"/>
+	</init>
+
+	<androidManifestUpdates>
+		<!-- 1. Drop the startup permission gate. -->
+		<loopElements tag="meta-data">
+			<setStringFromAttribute result="metaName" tag="$" name="android:name"/>
+			<setBoolIsEqual result="bIsStartupPermissions" arg1="$S(metaName)" arg2="com.epicgames.unreal.GameActivity.StartupPermissions"/>
+			<if condition="bIsStartupPermissions">
+				<true>
+					<removeElement tag="$"/>
+				</true>
+			</if>
+		</loopElements>
+
+		<!-- 2. Legacy storage permissions only apply up to Android 12L (API 32). -->
+		<loopElements tag="uses-permission">
+			<setStringFromAttribute result="permName" tag="$" name="android:name"/>
+			<setBoolIsEqual result="bIsWrite" arg1="$S(permName)" arg2="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<setBoolIsEqual result="bIsRead" arg1="$S(permName)" arg2="android.permission.READ_EXTERNAL_STORAGE"/>
+			<setBoolOr result="bIsStorage" arg1="$B(bIsWrite)" arg2="$B(bIsRead)"/>
+			<if condition="bIsStorage">
+				<true>
+					<addAttribute tag="$" name="android:maxSdkVersion" value="32"/>
+				</true>
+			</if>
+		</loopElements>
+	</androidManifestUpdates>
+</root>

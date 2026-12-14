@@ -1,0 +1,90 @@
+{
+  "title": "Witnesses: male Bunty (shaky); female line Wit_Cower is in WitnessF",
+  "voice_id": "aJvi405YOjCcIpwXXQn8",
+  "model": "eleven_v3",
+  "stability": 0.5,
+  "speed": 1.0,
+  "out_dir": "Saved/VO_Review/Witness",
+  "lines": [
+    {
+      "id": "Wit_Saw",
+      "roman": "Arre! Gupta ji ko maar raha hai!",
+      "takes": {
+        "A": "[young man, shocked, funny-scared] अरे! गुप्ता जी को मार रहा है!",
+        "B": "[young man, trembling, loud] अरे! गुप्ता जी को मार रहा है!"
+      }
+    },
+    {
+      "id": "Wit_Runner",
+      "roman": "Main police ko phone karta hoon!",
+      "takes": {
+        "A": "[young man, panicky, running] मैं पुलिस को फ़ोन करता हूँ!",
+        "B": "[young man, scared but brave, comic] मैं पुलिस को फ़ोन करता हूँ!"
+      }
+    },
+    {
+      "id": "Wit_Calling",
+      "roman": "Hello, chowki? Kirana dukaan pe maar-peet ho rahi hai!",
+      "takes": {
+        "A": "[young man, hurried whisper-shout] हेलो, चौकी? किराना दुकान पे मार-पीट हो रही है!",
+        "B": "[young man, panicky, fast] हेलो, चौकी? किराना दुकान पे मार-पीट हो रही है!"
+      }
+    },
+    {
+      "id": "Wit_Reported",
+      "roman": "Haan saab, maine dekha usko. Jaldi aao!",
+      "takes": {
+        "A": "[young man, breathless] हाँ साब, मैंने देखा उसको। जल्दी आओ!",
+        "B": "[young man, nervous, relieved] हाँ साब, मैंने देखा उसको। जल्दी आओ!"
+      }
+    },
+    {
+      "id": "Wit_Caught",
+      "roman": "Nahi bhai, maine kuch nahi dekha! Kasam se!",
+      "takes": {
+        "A": "[young man, terrified, funny] नहीं भाई, मैंने कुछ नहीं देखा! क़सम से!",
+        "B": "[young man, trembling, fast] नहीं भाई, मैंने कुछ नहीं देखा! क़सम से!"
+      }
+    },
+    {
+      "id": "Wit_Scared",
+      "roman": "Maaf karo bhai, main chup rahunga!",
+      "takes": {
+        "A": "[young man, cowering] माफ़ करो भाई, मैं चुप रहूँगा!",
+        "B": "[young man, whimpering, comic] माफ़ करो भाई, मैं चुप रहूँगा!"
+      }
+    },
+    {
+      "id": "Wit_Gunshot",
+      "roman": "Goli chali! Bhaago!",
+      "takes": {
+        "A": "[young man, panic, screaming] गोली चली! भागो!",
+        "B": "[young man, shrill, comic panic] गोली चली! भागो!"
+      }
+    },
+    {
+      "id": "Wit_Beg",
+      "roman": "Maaf karo bhai, jaane do mujhe!",
+      "takes": {
+        "A": "[young man, pleading] माफ़ करो भाई, जाने दो मुझे!",
+        "B": "[young man, shaky, comic] माफ़ करो भाई, जाने दो मुझे!"
+      }
+    },
+    {
+      "id": "Wit_RunAway",
+      "roman": "Bachao! Bhaago yahan se!",
+      "takes": {
+        "A": "[young man, panic] बचाओ! भागो यहाँ से!",
+        "B": "[young man, screaming, running] बचाओ! भागो यहाँ से!"
+      }
+    },
+    {
+      "id": "Wit_Retry",
+      "roman": "Maine bhi dekha! Main police ko bulata hoon!",
+      "takes": {
+        "A": "[young man, defiant fear] मैंने भी देखा! मैं पुलिस को बुलाता हूँ!",
+        "B": "[young man, nervous, brave] मैंने भी देखा! मैं पुलिस को बुलाता हूँ!"
+      }
+    }
+  ]
+}

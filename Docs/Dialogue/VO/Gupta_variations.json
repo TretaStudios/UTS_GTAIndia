@@ -1,0 +1,50 @@
+{
+  "title": "Gupta (Bhola)",
+  "voice_id": "KJoVndFL5L6d6P19lOUk",
+  "model": "eleven_v3",
+  "stability": 0.5,
+  "speed": 1.0,
+  "out_dir": "Saved/VO_Review/Gupta",
+  "lines": [
+    {
+      "id": "Shop_01",
+      "roman": "Haan bhai, kya chahiye?",
+      "takes": {
+        "A": "[Bihari accent, comic, friendly but wary] हाँ भाई, क्या चाहिए?",
+        "B": "[Bihari accent, comic, suspicious] हाँ भाई, क्या चाहिए?"
+      }
+    },
+    {
+      "id": "Shop_P2",
+      "roman": "Kaunsa Bhai? Ek paisa nahi milega. Nikal!",
+      "takes": {
+        "A": "[Bihari accent, comic, indignant] कौन सा भाई? एक पैसा नहीं मिलेगा। निकल!",
+        "B": "[Bihari accent, comic, nervous bravado] कौन सा भाई? एक पैसा नहीं मिलेगा। निकल!"
+      }
+    },
+    {
+      "id": "Shop_T2",
+      "roman": "Dhamki deta hai? Chhotu, Raju — maaro isko!",
+      "takes": {
+        "A": "[Bihari accent, comic, angry, panicked] धमकी देता है? छोटू, राजू... मारो इसको!",
+        "B": "[Bihari accent, comic, shouting for help] धमकी देता है? छोटू, राजू... मारो इसको!"
+      }
+    },
+    {
+      "id": "Shop_Surrender",
+      "roman": "Bas, bas! Mat maar… le, ₹2000.",
+      "takes": {
+        "A": "[Bihari accent, comic, pleading, breathless] बस, बस! मत मार... ले, दो हज़ार।",
+        "B": "[Bihari accent, comic, whimpering] बस, बस! मत मार... ले, दो हज़ार।"
+      }
+    },
+    {
+      "id": "Shop_Idle",
+      "roman": "Aur kya chahiye ab? Jaa yahan se…",
+      "takes": {
+        "A": "[Bihari accent, comic, resentful mutter] और क्या चाहिए अब? जा यहाँ से...",
+        "B": "[Bihari accent, comic, grumpy] और क्या चाहिए अब? जा यहाँ से..."
+      }
+    }
+  ]
+}
