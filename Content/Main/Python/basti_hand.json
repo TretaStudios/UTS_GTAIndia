@@ -1,0 +1,29 @@
+{
+  "_doc": "Hand-edited spots in L_Basti (basti_breakout.py writes this). Metres.",
+  "regions": [
+    {
+      "name": "PlayerHouse",
+      "shape": "rect",
+      "x": -40,
+      "y": -19,
+      "hx": 6.0,
+      "hy": 5.0
+    },
+    {
+      "name": "BhaiAdda",
+      "shape": "rect",
+      "x": -40,
+      "y": 1,
+      "hx": 7.5,
+      "hy": 6.0
+    },
+    {
+      "name": "Kirana",
+      "shape": "rect",
+      "x": 7,
+      "y": 1.5,
+      "hx": 5.0,
+      "hy": 4.0
+    }
+  ]
+}

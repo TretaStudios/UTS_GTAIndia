@@ -1,0 +1,2533 @@
+{
+ "version": 4,
+ "_schema": "see Docs/PlayArea/v4/LevelDesign.md section 'JSON schema'",
+ "units": "metres",
+ "axes": {
+  "x": "east",
+  "y": "north (map up). Step B: UE_X = x*100, UE_Y = -y*100, UE_yaw = -facing",
+  "facing": "degrees CCW from +X (east=0, north=90)",
+  "z": "up, ground = 0"
+ },
+ "playable": [
+  0,
+  0,
+  120,
+  100
+ ],
+ "plazas": [
+  {
+   "id": "adda",
+   "name": "Bhai's adda courtyard",
+   "rect": [
+    3,
+    43,
+    17,
+    57
+   ],
+   "ground": "Footpath",
+   "accent": "TarpGreen"
+  },
+  {
+   "id": "chowk",
+   "name": "Chowk",
+   "rect": [
+    43,
+    42.5,
+    63,
+    57.5
+   ],
+   "ground": "Footpath",
+   "accent": "TarpOrange"
+  },
+  {
+   "id": "chowki",
+   "name": "Chowki plaza",
+   "rect": [
+    86,
+    46,
+    98,
+    60
+   ],
+   "ground": "Asphalt",
+   "accent": "TarpBlue"
+  },
+  {
+   "id": "vanyard",
+   "name": "Van yard (nallah bridge)",
+   "rect": [
+    102,
+    12,
+    114,
+    34
+   ],
+   "ground": "Asphalt",
+   "accent": "TarpBlue"
+  }
+ ],
+ "streets": [
+  {
+   "id": "G_main",
+   "name": "Main gali",
+   "w": 5.5,
+   "role": "spine",
+   "pts": [
+    [
+     17,
+     52
+    ],
+    [
+     31,
+     52
+    ],
+    [
+     31,
+     44
+    ],
+    [
+     37,
+     44
+    ]
+   ]
+  },
+  {
+   "id": "G_neck",
+   "name": "Neck (compression)",
+   "w": 3.0,
+   "role": "spine",
+   "pts": [
+    [
+     37,
+     44
+    ],
+    [
+     43,
+     44
+    ]
+   ]
+  },
+  {
+   "id": "G_east",
+   "name": "East gali",
+   "w": 5.5,
+   "role": "spine",
+   "pts": [
+    [
+     63,
+     50
+    ],
+    [
+     72,
+     50
+    ],
+    [
+     72,
+     58
+    ],
+    [
+     86,
+     58
+    ]
+   ]
+  },
+  {
+   "id": "G_van",
+   "name": "Van road",
+   "w": 5.5,
+   "role": "spine",
+   "pts": [
+    [
+     95,
+     46
+    ],
+    [
+     95,
+     38
+    ],
+    [
+     104,
+     38
+    ],
+    [
+     104,
+     34
+    ]
+   ]
+  },
+  {
+   "id": "L_A",
+   "name": "Chase loop A (north)",
+   "w": 3.0,
+   "role": "loop",
+   "pts": [
+    [
+     71,
+     50
+    ],
+    [
+     71,
+     66
+    ],
+    [
+     65,
+     71.5
+    ],
+    [
+     45,
+     71.5
+    ],
+    [
+     36,
+     64
+    ],
+    [
+     36,
+     44
+    ]
+   ]
+  },
+  {
+   "id": "L_B",
+   "name": "Chase loop B (south)",
+   "w": 3.0,
+   "role": "loop",
+   "pts": [
+    [
+     71,
+     50
+    ],
+    [
+     71,
+     34
+    ],
+    [
+     65,
+     28.5
+    ],
+    [
+     45,
+     28.5
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     44
+    ]
+   ]
+  },
+  {
+   "id": "SQ",
+   "name": "2 m squeeze",
+   "w": 2.0,
+   "role": "squeeze",
+   "pts": [
+    [
+     36,
+     56
+    ],
+    [
+     43,
+     56
+    ]
+   ]
+  },
+  {
+   "id": "C_cut",
+   "name": "Zone 1 flank cut",
+   "w": 3.0,
+   "role": "flank",
+   "pts": [
+    [
+     17,
+     57.5
+    ],
+    [
+     22,
+     61
+    ],
+    [
+     29,
+     60.5
+    ],
+    [
+     31,
+     53.5
+    ]
+   ]
+  },
+  {
+   "id": "S_lane",
+   "name": "South lane (Zone 3 flank)",
+   "w": 4.0,
+   "role": "flank",
+   "pts": [
+    [
+     71,
+     34
+    ],
+    [
+     79,
+     30
+    ],
+    [
+     86,
+     24
+    ],
+    [
+     95,
+     24
+    ],
+    [
+     102,
+     28
+    ]
+   ]
+  }
+ ],
+ "fill_remainder": {
+  "density": 0.9,
+  "storeys": [
+   1,
+   2
+  ],
+  "note": "all non-street, non-plaza, non-boundary area not covered by a block below"
+ },
+ "blocks": [
+  {
+   "id": "B_N",
+   "name": "Mosque block (kirana frontage)",
+   "poly": [
+    [
+     38,
+     57.1
+    ],
+    [
+     43,
+     57.1
+    ],
+    [
+     43,
+     58
+    ],
+    [
+     63,
+     58
+    ],
+    [
+     63,
+     53.5
+    ],
+    [
+     69,
+     53.5
+    ],
+    [
+     69.5,
+     64
+    ],
+    [
+     64,
+     69.5
+    ],
+    [
+     45,
+     69.5
+    ],
+    [
+     38,
+     63.5
+    ]
+   ],
+   "density": 0.9,
+   "storeys": [
+    2,
+    3
+   ],
+   "palette": [
+    "Mint",
+    "Cream",
+    "Yellow"
+   ],
+   "frontage": "chowk N face = shop shutters + awnings"
+  },
+  {
+   "id": "B_W1",
+   "name": "Chowk west row",
+   "poly": [
+    [
+     38,
+     46.5
+    ],
+    [
+     43,
+     46.5
+    ],
+    [
+     43,
+     54.9
+    ],
+    [
+     38,
+     54.9
+    ]
+   ],
+   "density": 0.9,
+   "storeys": [
+    2,
+    2
+   ],
+   "palette": [
+    "Pink",
+    "Peach"
+   ]
+  },
+  {
+   "id": "B_S",
+   "name": "Tea-stall block",
+   "poly": [
+    [
+     38.2,
+     37.4
+    ],
+    [
+     45.5,
+     31.5
+    ],
+    [
+     63,
+     31.5
+    ],
+    [
+     69.5,
+     36.5
+    ],
+    [
+     69.5,
+     46.4
+    ],
+    [
+     63,
+     46.4
+    ],
+    [
+     63,
+     42
+    ],
+    [
+     38.2,
+     42
+    ]
+   ],
+   "density": 0.9,
+   "storeys": [
+    2,
+    3
+   ],
+   "palette": [
+    "Sky",
+    "Lilac",
+    "Peach"
+   ],
+   "frontage": "chowk S face = tea stall + shuttered shops"
+  },
+  {
+   "id": "B_SE",
+   "name": "Booth block (rooftop route 2)",
+   "poly": [
+    [
+     74,
+     36.5
+    ],
+    [
+     82,
+     34
+    ],
+    [
+     91,
+     31
+    ],
+    [
+     91,
+     45.5
+    ],
+    [
+     85.5,
+     45.5
+    ],
+    [
+     85.5,
+     52.9
+    ],
+    [
+     76,
+     52.9
+    ],
+    [
+     76,
+     46.3
+    ],
+    [
+     74,
+     46.3
+    ]
+   ],
+   "density": 0.85,
+   "storeys": [
+    1,
+    2
+   ],
+   "palette": [
+    "Peach",
+    "Yellow",
+    "Pink"
+   ]
+  },
+  {
+   "id": "B_C",
+   "name": "Cut block",
+   "poly": [
+    [
+     19.5,
+     55.5
+    ],
+    [
+     24,
+     58
+    ],
+    [
+     28,
+     57.5
+    ],
+    [
+     28.5,
+     55.5
+    ],
+    [
+     25,
+     55.4
+    ]
+   ],
+   "density": 0.9,
+   "storeys": [
+    1,
+    2
+   ],
+   "palette": [
+    "Lilac",
+    "Mint"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "id": "minaret",
+   "name": "Mosque minaret (hub)",
+   "pos": [
+    60,
+    66
+   ],
+   "size": [
+    3,
+    3
+   ],
+   "height": 28,
+   "inside_block": true,
+   "mat": "White",
+   "visible_from": "adda courtyard, whole gali, chowk"
+  },
+  {
+   "id": "mosque",
+   "name": "Mosque hall",
+   "pos": [
+    53,
+    63
+   ],
+   "size": [
+    10,
+    8
+   ],
+   "height": 7,
+   "inside_block": true,
+   "mat": "Mint"
+  },
+  {
+   "id": "water_tank",
+   "name": "Water tank on stilts (home)",
+   "pos": [
+    15,
+    62
+   ],
+   "size": [
+    5,
+    5
+   ],
+   "height": 15,
+   "inside_block": true,
+   "mat": "TankBlack",
+   "visible_from": "adda, gali, chowk W half"
+  },
+  {
+   "id": "highrise",
+   "name": "Half-built high-rise (exit)",
+   "pos": [
+    130,
+    72
+   ],
+   "size": [
+    16,
+    16
+   ],
+   "height": 55,
+   "outside_playable": true,
+   "mat": "Weathered",
+   "visible_from": "chowk E half, E gali, plaza, van yard"
+  },
+  {
+   "id": "adda_house",
+   "name": "Bhai's adda building",
+   "pos": [
+    5,
+    50
+   ],
+   "size": [
+    4,
+    9
+   ],
+   "height": 7,
+   "inside_block": true,
+   "mat": "TarpGreen"
+  },
+  {
+   "id": "chowki_bldg",
+   "name": "Police chowki building",
+   "pos": [
+    92,
+    61.6
+   ],
+   "size": [
+    9,
+    3
+   ],
+   "height": 4.5,
+   "inside_block": true,
+   "mat": "TarpBlue"
+  },
+  {
+   "id": "kirana",
+   "name": "Kirana shop (chowk S face, W end)",
+   "pos": [
+    47,
+    41.2
+   ],
+   "size": [
+    6,
+    2.4
+   ],
+   "height": 4,
+   "inside_block": true,
+   "mat": "Mint"
+  },
+  {
+   "id": "phone_booth",
+   "name": "Phone booth kiosk",
+   "pos": [
+    72.8,
+    47.6
+   ],
+   "size": [
+    1.4,
+    1.4
+   ],
+   "height": 2.4,
+   "inside_block": true,
+   "mat": "Red"
+  }
+ ],
+ "cover": [
+  {
+   "id": "G1.1",
+   "team": "gang",
+   "zone": 1,
+   "kind": "handcart",
+   "pos": [
+    14,
+    46
+   ],
+   "facing": 0,
+   "size": [
+    2.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "G1.2",
+   "team": "gang",
+   "zone": 1,
+   "kind": "crate",
+   "pos": [
+    14.2,
+    54.2
+   ],
+   "facing": 0,
+   "size": [
+    2.4,
+    0.8,
+    1.0
+   ]
+  },
+  {
+   "id": "G1.3",
+   "team": "gang",
+   "zone": 1,
+   "kind": "drum",
+   "pos": [
+    16.2,
+    50.5
+   ],
+   "facing": 0,
+   "size": [
+    1.2,
+    1.2,
+    1.0
+   ]
+  },
+  {
+   "id": "G1.4",
+   "team": "gang",
+   "zone": 1,
+   "kind": "sandbag",
+   "pos": [
+    10,
+    46
+   ],
+   "facing": 0,
+   "size": [
+    2.0,
+    0.8,
+    0.9
+   ]
+  },
+  {
+   "id": "P1.1",
+   "team": "police",
+   "zone": 1,
+   "kind": "sandbag",
+   "pos": [
+    20.5,
+    50.4
+   ],
+   "facing": 180,
+   "size": [
+    2.0,
+    0.8,
+    0.9
+   ]
+  },
+  {
+   "id": "P1.2",
+   "team": "police",
+   "zone": 1,
+   "kind": "crate",
+   "pos": [
+    25.5,
+    53.8
+   ],
+   "facing": 180,
+   "size": [
+    1.6,
+    0.8,
+    1.0
+   ]
+  },
+  {
+   "id": "P1.3",
+   "team": "police",
+   "zone": 1,
+   "kind": "drum",
+   "pos": [
+    30,
+    50.6
+   ],
+   "facing": 180,
+   "size": [
+    1.2,
+    1.2,
+    1.0
+   ]
+  },
+  {
+   "id": "P1.4",
+   "team": "police",
+   "zone": 1,
+   "kind": "handcart",
+   "pos": [
+    32.8,
+    45.8
+   ],
+   "facing": 180,
+   "size": [
+    1.0,
+    2.0,
+    1.0
+   ]
+  },
+  {
+   "id": "G2.1",
+   "team": "gang",
+   "zone": 2,
+   "kind": "crate",
+   "pos": [
+    45.8,
+    46.6
+   ],
+   "facing": 0,
+   "size": [
+    2.0,
+    0.8,
+    1.0
+   ]
+  },
+  {
+   "id": "G2.2",
+   "team": "gang",
+   "zone": 2,
+   "kind": "handcart",
+   "pos": [
+    47,
+    51.2
+   ],
+   "facing": 0,
+   "size": [
+    2.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "G2.3",
+   "team": "gang",
+   "zone": 2,
+   "kind": "crate",
+   "pos": [
+    49.5,
+    55.5
+   ],
+   "facing": 0,
+   "size": [
+    2.0,
+    0.8,
+    1.0
+   ]
+  },
+  {
+   "id": "P2.1",
+   "team": "police",
+   "zone": 2,
+   "kind": "handcart",
+   "pos": [
+    54.5,
+    45.5
+   ],
+   "facing": 180,
+   "size": [
+    2.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "P2.2",
+   "team": "police",
+   "zone": 2,
+   "kind": "drum",
+   "pos": [
+    56.5,
+    53.5
+   ],
+   "facing": 180,
+   "size": [
+    1.2,
+    1.2,
+    1.0
+   ]
+  },
+  {
+   "id": "P2.3",
+   "team": "police",
+   "zone": 2,
+   "kind": "crate",
+   "pos": [
+    59.5,
+    48.5
+   ],
+   "facing": 180,
+   "size": [
+    2.4,
+    0.8,
+    1.0
+   ]
+  },
+  {
+   "id": "P2.4",
+   "team": "police",
+   "zone": 2,
+   "kind": "handcart",
+   "pos": [
+    60.8,
+    54
+   ],
+   "facing": 180,
+   "size": [
+    2.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "G3.1",
+   "team": "gang",
+   "zone": 3,
+   "kind": "crate",
+   "pos": [
+    88,
+    56.4
+   ],
+   "facing": 0,
+   "size": [
+    1.6,
+    0.8,
+    1.0
+   ]
+  },
+  {
+   "id": "G3.2",
+   "team": "gang",
+   "zone": 3,
+   "kind": "drum",
+   "pos": [
+    88.4,
+    51.6
+   ],
+   "facing": 0,
+   "size": [
+    1.2,
+    1.2,
+    1.0
+   ]
+  },
+  {
+   "id": "G3.3",
+   "team": "gang",
+   "zone": 3,
+   "kind": "handcart",
+   "pos": [
+    91,
+    54.4
+   ],
+   "facing": 0,
+   "size": [
+    2.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "P3.1",
+   "team": "police",
+   "zone": 3,
+   "kind": "barrier",
+   "pos": [
+    94,
+    57.8
+   ],
+   "facing": 180,
+   "size": [
+    2.6,
+    0.6,
+    1.0
+   ]
+  },
+  {
+   "id": "P3.2",
+   "team": "police",
+   "zone": 3,
+   "kind": "barrier",
+   "pos": [
+    95.5,
+    52.5
+   ],
+   "facing": 180,
+   "size": [
+    2.6,
+    0.6,
+    1.0
+   ]
+  },
+  {
+   "id": "P3.3",
+   "team": "police",
+   "zone": 3,
+   "kind": "barrier",
+   "pos": [
+    92.2,
+    48
+   ],
+   "facing": 150,
+   "size": [
+    2.6,
+    0.6,
+    1.0
+   ]
+  },
+  {
+   "id": "G3.4",
+   "team": "gang",
+   "zone": 3,
+   "kind": "crate",
+   "pos": [
+    93.5,
+    43.6
+   ],
+   "facing": 0,
+   "size": [
+    1.6,
+    0.8,
+    1.0
+   ]
+  },
+  {
+   "id": "G3.5",
+   "team": "gang",
+   "zone": 3,
+   "kind": "sandbag",
+   "pos": [
+    93.6,
+    39.8
+   ],
+   "facing": 0,
+   "size": [
+    2.0,
+    0.8,
+    0.9
+   ]
+  },
+  {
+   "id": "P3.4",
+   "team": "police",
+   "zone": 3,
+   "kind": "barrier",
+   "pos": [
+    99.4,
+    38.8
+   ],
+   "facing": 180,
+   "size": [
+    2.6,
+    0.6,
+    1.0
+   ]
+  },
+  {
+   "id": "P3.5",
+   "team": "police",
+   "zone": 3,
+   "kind": "barrier",
+   "pos": [
+    105,
+    36.2
+   ],
+   "facing": 150,
+   "size": [
+    2.6,
+    0.6,
+    1.0
+   ]
+  }
+ ],
+ "boundary": [
+  {
+   "id": "N_rail",
+   "name": "Rail embankment",
+   "side": "N",
+   "rect": [
+    0,
+    92,
+    120,
+    100
+   ],
+   "height": 5,
+   "mats": [
+    "Weathered",
+    "Rail"
+   ],
+   "note": "sloped embankment + fence + track strip; no gap"
+  },
+  {
+   "id": "S_nallah",
+   "name": "Nallah + retaining wall",
+   "side": "S",
+   "rect": [
+    0,
+    0,
+    120,
+    8.5
+   ],
+   "height": 2.6,
+   "mats": [
+    "Gutter",
+    "Cream"
+   ],
+   "note": "open drain behind a 2.6 m wall + rail; bridge at x 104-112"
+  },
+  {
+   "id": "S_bridge",
+   "name": "Closed nallah bridge",
+   "side": "S",
+   "rect": [
+    104,
+    0,
+    112,
+    10
+   ],
+   "height": 2.4,
+   "mats": [
+    "TarpBlue",
+    "Red"
+   ],
+   "note": "police truck + barricade block the bridge mouth"
+  },
+  {
+   "id": "E_hoarding",
+   "name": "Construction hoarding",
+   "side": "E",
+   "rect": [
+    115,
+    8.5,
+    120,
+    92
+   ],
+   "height": 3.2,
+   "mats": [
+    "TarpOrange",
+    "Weathered"
+   ],
+   "note": "tin sheet hoarding; half-built high-rise rises behind it"
+  },
+  {
+   "id": "W_wall",
+   "name": "Unbroken shack wall",
+   "side": "W",
+   "rect": [
+    0,
+    8.5,
+    3,
+    92
+   ],
+   "height": 7,
+   "mats": [
+    "Pink",
+    "Peach",
+    "Mint",
+    "Weathered"
+   ],
+   "note": "continuous 2-storey shack facade, no doors"
+  }
+ ],
+ "rooftops": [
+  {
+   "id": "R1",
+   "name": "Rooftop route 1 (tea stall -> E gali)",
+   "use": "Phase 1 chase escape; Zone 2 flank (lands behind police cover P2.5)",
+   "steps": [
+    {
+     "label": "crate stack",
+     "pos": [
+      53.2,
+      43.2
+     ],
+     "size": [
+      1.6,
+      1.6
+     ],
+     "top": 1.1
+    },
+    {
+     "label": "tea-stall awning / scaffold",
+     "pos": [
+      54.8,
+      40.8
+     ],
+     "size": [
+      3,
+      2.4
+     ],
+     "top": 2.4
+    },
+    {
+     "label": "B_S roof platform",
+     "pos": [
+      57,
+      37.5
+     ],
+     "size": [
+      4,
+      4
+     ],
+     "top": 3.8
+    },
+    {
+     "label": "roof walk (tin + planks)",
+     "pos": [
+      63.5,
+      37.5
+     ],
+     "size": [
+      9,
+      3
+     ],
+     "top": 3.8
+    },
+    {
+     "label": "drum stack (drop-off)",
+     "pos": [
+      67.2,
+      46.7
+     ],
+     "size": [
+      1.6,
+      1.6
+     ],
+     "top": 1.6
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "name": "Rooftop route 2 (booth -> van road)",
+   "use": "Phase 1 chase escape; Zone 3 flank (lands at the van-road mouth beside G3.4)",
+   "steps": [
+    {
+     "label": "crate stack",
+     "pos": [
+      74.3,
+      49.0
+     ],
+     "size": [
+      1.6,
+      1.6
+     ],
+     "top": 1.0
+    },
+    {
+     "label": "shed roof",
+     "pos": [
+      78,
+      45.2
+     ],
+     "size": [
+      3,
+      2.6
+     ],
+     "top": 2.4
+    },
+    {
+     "label": "B_SE roof platform",
+     "pos": [
+      81.5,
+      42.2
+     ],
+     "size": [
+      4,
+      4
+     ],
+     "top": 3.8
+    },
+    {
+     "label": "roof walk (1.5 m jump gap at x 86)",
+     "pos": [
+      86,
+      40.5
+     ],
+     "size": [
+      8,
+      3
+     ],
+     "top": 3.8
+    },
+    {
+     "label": "drum stack (drop-off)",
+     "pos": [
+      92.6,
+      43.4
+     ],
+     "size": [
+      1.6,
+      1.6
+     ],
+     "top": 1.6
+    }
+   ]
+  }
+ ],
+ "zones": [
+  {
+   "id": 1,
+   "name": "Zone 1 - Adda & gali",
+   "rect": [
+    3,
+    40,
+    37,
+    62
+   ],
+   "trigger": {
+    "pos": [
+     11,
+     50
+    ],
+    "size": [
+     14,
+     14
+    ]
+   },
+   "police": {
+    "base": 2,
+    "report": 3
+   },
+   "flank": "C_cut"
+  },
+  {
+   "id": 2,
+   "name": "Zone 2 - Chowk",
+   "rect": [
+    37,
+    40,
+    86,
+    62
+   ],
+   "trigger": {
+    "pos": [
+     38.5,
+     44
+    ],
+    "size": [
+     3,
+     4
+    ]
+   },
+   "police": {
+    "base": 3,
+    "report": 4
+   },
+   "flank": "L_B / R1"
+  },
+  {
+   "id": 3,
+   "name": "Zone 3 - Chowki & van road",
+   "rect": [
+    84,
+    10,
+    115,
+    66
+   ],
+   "trigger": {
+    "pos": [
+     85,
+     58
+    ],
+    "size": [
+     3,
+     5.5
+    ]
+   },
+   "police": {
+    "base": 4,
+    "report": 5
+   },
+   "flank": "S_lane / R2"
+  }
+ ],
+ "occluders": [
+  {
+   "id": "O_auto_Z2",
+   "kind": "parked auto-rickshaw",
+   "rect": [
+    64.2,
+    47.3,
+    66.0,
+    50.4
+   ],
+   "height": 1.7,
+   "cover": {
+    "team": "police",
+    "zone": 2
+   },
+   "note": "E-gali chicane 1: with O_cart_Z2 blocks the straight neck->E-gali line (40 m -> ~30 m); doubles as high cover"
+  },
+  {
+   "id": "O_cart_Z2",
+   "kind": "parked handcart stack",
+   "rect": [
+    67.6,
+    49.6,
+    69.4,
+    52.7
+   ],
+   "height": 1.7,
+   "cover": {
+    "team": "police",
+    "zone": 2
+   },
+   "note": "E-gali chicane 2 (gap 1.6 m between the two)"
+  },
+  {
+   "id": "O_tanker_Z3",
+   "kind": "water tanker",
+   "rect": [
+    102.4,
+    30.2,
+    105.0,
+    32.4
+   ],
+   "height": 2.4,
+   "note": "yard entrance: breaks the diagonal from the plaza into the van yard"
+  }
+ ],
+ "routes": {
+  "critical_path": [
+   [
+    13.5,
+    51
+   ],
+   [
+    17,
+    52
+   ],
+   [
+    31,
+    52
+   ],
+   [
+    31,
+    44
+   ],
+   [
+    37,
+    44
+   ],
+   [
+    43,
+    44
+   ],
+   [
+    53,
+    47.5
+   ],
+   [
+    63,
+    50
+   ],
+   [
+    72,
+    50
+   ],
+   [
+    72,
+    58
+   ],
+   [
+    86,
+    58
+   ],
+   [
+    92,
+    53
+   ],
+   [
+    95,
+    46
+   ],
+   [
+    95,
+    38
+   ],
+   [
+    104,
+    38
+   ],
+   [
+    104,
+    34
+   ],
+   [
+    105,
+    27
+   ]
+  ],
+  "bhai_to_kirana": [
+   [
+    13.5,
+    51
+   ],
+   [
+    17,
+    52
+   ],
+   [
+    31,
+    52
+   ],
+   [
+    31,
+    44
+   ],
+   [
+    37,
+    44
+   ],
+   [
+    43,
+    44
+   ],
+   [
+    47,
+    43.2
+   ]
+  ],
+  "witness_run": [
+   [
+    52.5,
+    54
+   ],
+   [
+    63,
+    50
+   ],
+   [
+    72,
+    50
+   ],
+   [
+    72.6,
+    48.4
+   ]
+  ],
+  "player_intercept": [
+   [
+    47,
+    45
+   ],
+   [
+    55,
+    49
+   ],
+   [
+    63,
+    50
+   ],
+   [
+    72,
+    50
+   ],
+   [
+    72.6,
+    48.4
+   ]
+  ],
+  "patrol": [
+   [
+    92,
+    55
+   ],
+   [
+    86,
+    58
+   ],
+   [
+    72,
+    58
+   ],
+   [
+    72,
+    50
+   ],
+   [
+    63,
+    50
+   ],
+   [
+    53,
+    50
+   ]
+  ],
+  "loop_A": [
+   [
+    71,
+    50
+   ],
+   [
+    71,
+    66
+   ],
+   [
+    65,
+    71.5
+   ],
+   [
+    45,
+    71.5
+   ],
+   [
+    36,
+    64
+   ],
+   [
+    36,
+    44
+   ],
+   [
+    43,
+    44
+   ],
+   [
+    53,
+    47.5
+   ],
+   [
+    63,
+    50
+   ],
+   [
+    71,
+    50
+   ]
+  ],
+  "loop_B": [
+   [
+    71,
+    50
+   ],
+   [
+    71,
+    34
+   ],
+   [
+    65,
+    28.5
+   ],
+   [
+    45,
+    28.5
+   ],
+   [
+    36,
+    36
+   ],
+   [
+    36,
+    44
+   ],
+   [
+    43,
+    44
+   ],
+   [
+    53,
+    47.5
+   ],
+   [
+    63,
+    50
+   ],
+   [
+    71,
+    50
+   ]
+  ],
+  "flank_Z1": [
+   [
+    17,
+    57.5
+   ],
+   [
+    22,
+    61
+   ],
+   [
+    29,
+    60.5
+   ],
+   [
+    31,
+    53.5
+   ]
+  ],
+  "flank_Z2_loopB": [
+   [
+    36,
+    44
+   ],
+   [
+    36,
+    36
+   ],
+   [
+    45,
+    28.5
+   ],
+   [
+    65,
+    28.5
+   ],
+   [
+    71,
+    34
+   ],
+   [
+    71,
+    50
+   ]
+  ],
+  "flank_Z3_slane": [
+   [
+    71,
+    34
+   ],
+   [
+    79,
+    30
+   ],
+   [
+    86,
+    24
+   ],
+   [
+    95,
+    24
+   ],
+   [
+    102,
+    28
+   ],
+   [
+    105,
+    27
+   ]
+  ],
+  "R1": [
+   [
+    53.2,
+    43.2
+   ],
+   [
+    54.8,
+    40.8
+   ],
+   [
+    57,
+    37.5
+   ],
+   [
+    67,
+    37.5
+   ],
+   [
+    67.2,
+    46.7
+   ]
+  ],
+  "R2": [
+   [
+    74.3,
+    49.0
+   ],
+   [
+    78,
+    45.2
+   ],
+   [
+    81.5,
+    42.2
+   ],
+   [
+    90,
+    40.5
+   ],
+   [
+    92.6,
+    43.4
+   ]
+  ]
+ },
+ "sightlines": [
+  {
+   "zone": 1,
+   "from": [
+    4,
+    52
+   ],
+   "bearing": 0,
+   "fov": 20,
+   "len": 32,
+   "note": "courtyard W wall -> end of straight gali leg"
+  },
+  {
+   "zone": 2,
+   "from": [
+    43.5,
+    44
+   ],
+   "bearing": 9,
+   "fov": 30,
+   "len": 31,
+   "note": "neck mouth -> E-gali corner"
+  },
+  {
+   "zone": 3,
+   "from": [
+    86.5,
+    58
+   ],
+   "bearing": -30,
+   "fov": 30,
+   "len": 14,
+   "note": "plaza entry -> far plaza corner"
+  },
+  {
+   "zone": 3,
+   "from": [
+    95,
+    45
+   ],
+   "bearing": -90,
+   "fov": 12,
+   "len": 12,
+   "note": "van-road leg"
+  }
+ ],
+ "markers": [
+  {
+   "type": "PlayerStart",
+   "label": "PlayerStart",
+   "pos": [
+    10,
+    47.5
+   ],
+   "facing": 0
+  },
+  {
+   "type": "Marker.Bhai",
+   "label": "Bhai",
+   "pos": [
+    13.5,
+    51
+   ],
+   "facing": 180
+  },
+  {
+   "type": "Ally.Spawn",
+   "label": "Ally.Spawn.1",
+   "pos": [
+    9,
+    46.5
+   ],
+   "facing": 0
+  },
+  {
+   "type": "Ally.Spawn",
+   "label": "Ally.Spawn.2",
+   "pos": [
+    9,
+    53.5
+   ],
+   "facing": 0
+  },
+  {
+   "type": "Checkpoint",
+   "label": "Checkpoint.1",
+   "pos": [
+    11,
+    50
+   ],
+   "facing": 0,
+   "zone": 1
+  },
+  {
+   "type": "Checkpoint",
+   "label": "Checkpoint.2",
+   "pos": [
+    30.5,
+    48
+   ],
+   "facing": 0,
+   "zone": 2,
+   "note": "safe pocket in the gali elbow, behind the neck"
+  },
+  {
+   "type": "Checkpoint",
+   "label": "Checkpoint.3",
+   "pos": [
+    61.5,
+    48
+   ],
+   "facing": 0,
+   "zone": 3,
+   "note": "chowk E exit"
+  },
+  {
+   "type": "Zone.Trigger",
+   "label": "Zone.Trigger.1",
+   "pos": [
+    11,
+    50
+   ],
+   "facing": 0,
+   "zone": 1,
+   "size": [
+    14,
+    14
+   ]
+  },
+  {
+   "type": "Zone.Trigger",
+   "label": "Zone.Trigger.2",
+   "pos": [
+    38.5,
+    44
+   ],
+   "facing": 0,
+   "zone": 2,
+   "size": [
+    3,
+    4
+   ]
+  },
+  {
+   "type": "Zone.Trigger",
+   "label": "Zone.Trigger.3",
+   "pos": [
+    85,
+    58
+   ],
+   "facing": 0,
+   "zone": 3,
+   "size": [
+    3,
+    5.5
+   ]
+  },
+  {
+   "type": "Marker.Kirana",
+   "label": "Kirana.Door",
+   "pos": [
+    47,
+    42.8
+   ],
+   "facing": 90
+  },
+  {
+   "type": "Marker.Shopkeeper",
+   "label": "Shopkeeper",
+   "pos": [
+    47,
+    41.7
+   ],
+   "facing": 90
+  },
+  {
+   "type": "Goon.Spawn",
+   "label": "Goon.1",
+   "pos": [
+    45,
+    43.4
+   ],
+   "facing": 90
+  },
+  {
+   "type": "Goon.Spawn",
+   "label": "Goon.2",
+   "pos": [
+    49,
+    43.4
+   ],
+   "facing": 90
+  },
+  {
+   "type": "Marker.TeaStall",
+   "label": "TeaStall",
+   "pos": [
+    55.5,
+    43.3
+   ],
+   "facing": 90
+  },
+  {
+   "type": "Witness",
+   "label": "Witness.1",
+   "pos": [
+    52.5,
+    54
+   ],
+   "facing": 0,
+   "note": "runner candidate; ~22 m run to the booth"
+  },
+  {
+   "type": "Witness",
+   "label": "Witness.2",
+   "pos": [
+    58.5,
+    46.5
+   ],
+   "facing": 0
+  },
+  {
+   "type": "Witness",
+   "label": "Witness.3",
+   "pos": [
+    50,
+    51.5
+   ],
+   "facing": 0
+  },
+  {
+   "type": "PhoneBooth",
+   "label": "PhoneBooth",
+   "pos": [
+    72.8,
+    47.6
+   ],
+   "facing": 90
+  },
+  {
+   "type": "Marker.Chowki",
+   "label": "Chowki.Door",
+   "pos": [
+    92,
+    60.2
+   ],
+   "facing": -90
+  },
+  {
+   "type": "Cop.Spawn",
+   "label": "Cop.Chowki",
+   "pos": [
+    91,
+    57.5
+   ],
+   "facing": -90,
+   "note": "havaldar start (Phase 1)"
+  },
+  {
+   "type": "Patrol",
+   "label": "Patrol.1",
+   "pos": [
+    92,
+    55
+   ],
+   "facing": 0
+  },
+  {
+   "type": "Patrol",
+   "label": "Patrol.2",
+   "pos": [
+    86,
+    58
+   ],
+   "facing": 0
+  },
+  {
+   "type": "Patrol",
+   "label": "Patrol.3",
+   "pos": [
+    72,
+    54
+   ],
+   "facing": 0
+  },
+  {
+   "type": "Patrol",
+   "label": "Patrol.4",
+   "pos": [
+    66.8,
+    51.5
+   ],
+   "facing": 0
+  },
+  {
+   "type": "Patrol",
+   "label": "Patrol.5",
+   "pos": [
+    53,
+    50
+   ],
+   "facing": 0
+  },
+  {
+   "type": "ChaseLoop",
+   "label": "ChaseLoop.A",
+   "pos": [
+    55,
+    71.5
+   ],
+   "facing": 0,
+   "note": "north loop, around B_N"
+  },
+  {
+   "type": "ChaseLoop",
+   "label": "ChaseLoop.B",
+   "pos": [
+    55,
+    28.5
+   ],
+   "facing": 0,
+   "note": "south loop, around B_S + tea stall"
+  },
+  {
+   "type": "Squeeze",
+   "label": "Squeeze.2m",
+   "pos": [
+    39.5,
+    56
+   ],
+   "facing": 0,
+   "note": "2.0 m wide, 7 m long"
+  },
+  {
+   "type": "Roof.Start",
+   "label": "Roof.1.Start",
+   "pos": [
+    53.2,
+    43.2
+   ],
+   "facing": 90
+  },
+  {
+   "type": "Roof.End",
+   "label": "Roof.1.End",
+   "pos": [
+    67.2,
+    46.7
+   ],
+   "facing": 270
+  },
+  {
+   "type": "Roof.Start",
+   "label": "Roof.2.Start",
+   "pos": [
+    74.3,
+    49.0
+   ],
+   "facing": 90
+  },
+  {
+   "type": "Roof.End",
+   "label": "Roof.2.End",
+   "pos": [
+    92.6,
+    43.4
+   ],
+   "facing": 270
+  },
+  {
+   "type": "Spawn.Police",
+   "label": "Spawn.Police.Z1.1",
+   "pos": [
+    28,
+    51
+   ],
+   "facing": 180,
+   "zone": 1,
+   "tier": "base"
+  },
+  {
+   "type": "Spawn.Police",
+   "label": "Spawn.Police.Z1.2",
+   "pos": [
+    31,
+    50
+   ],
+   "facing": 180,
+   "zone": 1,
+   "tier": "base"
+  },
+  {
+   "type": "Spawn.Police",
+   "label": "Spawn.Police.Z1.3",
+   "pos": [
+    33.5,
+    46
+   ],
+   "facing": 180,
+   "zone": 1,
+   "tier": "report"
+  },
+  {
+   "type": "Spawn.Police",
+   "label": "Spawn.Police.Z1.4",
+   "pos": [
+    26,
+    53.2
+   ],
+   "facing": 180,
+   "zone": 1,
+   "tier": "report"
+  },
+  {
+   "type": "Spawn.Police",
+   "label": "Spawn.Police.Z1.5",
+   "pos": [
+    35,
+    45
+   ],
+   "facing": 180,
+   "zone": 1,
+   "tier": "report"
+  },
+  {
+   "type": "Spawn.Police",
+   "label": "Spawn.Police.Z2.1",
+   "pos": [
+    55.5,
+    50
+   ],
+   "facing": 180,
+   "zone": 2,
+   "tier": "base"
+  },
+  {
+   "type": "Spawn.Police",
+   "label": "Spawn.Police.Z2.2",
+   "pos": [
+    58,
+    45.5
+   ],
+   "facing": 180,
+   "zone": 2,
+   "tier": "base"
+  },
+  {
+   "type": "Spawn.Police",
+   "label": "Spawn.Police.Z2.3",
+   "pos": [
+    60,
+    52.5
+   ],
+   "facing": 180,
+   "zone": 2,
+   "tier": "base"
+  },
+  {
+   "type": "Spawn.Police",
+   "label": "Spawn.Police.Z2.4",
+   "pos": [
+    62,
+    47
+   ],
+   "facing": 180,
+   "zone": 2,
+   "tier": "report"
+  },
+  {
+   "type": "Spawn.Police",
+   "label": "Spawn.Police.Z2.5",
+   "pos": [
+    66.8,
+    51.3
+   ],
+   "facing": 180,
+   "zone": 2,
+   "tier": "report"
+  },
+  {
+   "type": "Spawn.Police",
+   "label": "Spawn.Police.Z3.1",
+   "pos": [
+    94,
+    56
+   ],
+   "facing": 180,
+   "zone": 3,
+   "tier": "base"
+  },
+  {
+   "type": "Spawn.Police",
+   "label": "Spawn.Police.Z3.2",
+   "pos": [
+    93,
+    52
+   ],
+   "facing": 180,
+   "zone": 3,
+   "tier": "base"
+  },
+  {
+   "type": "Spawn.Police",
+   "label": "Spawn.Police.Z3.3",
+   "pos": [
+    91.5,
+    49
+   ],
+   "facing": 180,
+   "zone": 3,
+   "tier": "base"
+  },
+  {
+   "type": "Spawn.Police",
+   "label": "Spawn.Police.Z3.4",
+   "pos": [
+    96,
+    44
+   ],
+   "facing": 180,
+   "zone": 3,
+   "tier": "base"
+  },
+  {
+   "type": "Spawn.Police",
+   "label": "Spawn.Police.Z3.5",
+   "pos": [
+    99,
+    38.5
+   ],
+   "facing": 180,
+   "zone": 3,
+   "tier": "report"
+  },
+  {
+   "type": "Ally.Follow",
+   "label": "Ally.Follow.Z2.1",
+   "pos": [
+    40,
+    44.6
+   ],
+   "facing": 0,
+   "zone": 2
+  },
+  {
+   "type": "Ally.Follow",
+   "label": "Ally.Follow.Z2.2",
+   "pos": [
+    41,
+    43.4
+   ],
+   "facing": 0,
+   "zone": 2
+  },
+  {
+   "type": "Ally.Follow",
+   "label": "Ally.Follow.Z3.1",
+   "pos": [
+    87.5,
+    57.2
+   ],
+   "facing": 0,
+   "zone": 3
+  },
+  {
+   "type": "Ally.Follow",
+   "label": "Ally.Follow.Z3.2",
+   "pos": [
+    88,
+    55
+   ],
+   "facing": 0,
+   "zone": 3
+  },
+  {
+   "type": "Van",
+   "label": "Van",
+   "pos": [
+    105,
+    27
+   ],
+   "facing": 90
+  },
+  {
+   "type": "Van.Interact",
+   "label": "Van.Interact",
+   "pos": [
+    106.8,
+    28.5
+   ],
+   "facing": 90
+  },
+  {
+   "type": "Lamp",
+   "label": "Lamp.1",
+   "pos": [
+    21,
+    50.4
+   ],
+   "facing": 0,
+   "tint": "TarpOrange",
+   "note": "warm lamp + orange tarp = breadcrumb on the spine"
+  },
+  {
+   "type": "Lamp",
+   "label": "Lamp.2",
+   "pos": [
+    27,
+    53.7
+   ],
+   "facing": 0,
+   "tint": "TarpOrange",
+   "note": "warm lamp + orange tarp = breadcrumb on the spine"
+  },
+  {
+   "type": "Lamp",
+   "label": "Lamp.3",
+   "pos": [
+    34.4,
+    49
+   ],
+   "facing": 0,
+   "tint": "TarpOrange",
+   "note": "warm lamp + orange tarp = breadcrumb on the spine"
+  },
+  {
+   "type": "Lamp",
+   "label": "Lamp.4",
+   "pos": [
+    44.2,
+    56.7
+   ],
+   "facing": 0,
+   "tint": "TarpOrange",
+   "note": "warm lamp + orange tarp = breadcrumb on the spine"
+  },
+  {
+   "type": "Lamp",
+   "label": "Lamp.5",
+   "pos": [
+    52,
+    56.8
+   ],
+   "facing": 0,
+   "tint": "TarpOrange",
+   "note": "warm lamp + orange tarp = breadcrumb on the spine"
+  },
+  {
+   "type": "Lamp",
+   "label": "Lamp.6",
+   "pos": [
+    60,
+    43.6
+   ],
+   "facing": 0,
+   "tint": "TarpOrange",
+   "note": "warm lamp + orange tarp = breadcrumb on the spine"
+  },
+  {
+   "type": "Lamp",
+   "label": "Lamp.7",
+   "pos": [
+    66.2,
+    52.3
+   ],
+   "facing": 0,
+   "tint": "TarpOrange",
+   "note": "warm lamp + orange tarp = breadcrumb on the spine"
+  },
+  {
+   "type": "Lamp",
+   "label": "Lamp.8",
+   "pos": [
+    74.6,
+    56.8
+   ],
+   "facing": 0,
+   "tint": "TarpOrange",
+   "note": "warm lamp + orange tarp = breadcrumb on the spine"
+  },
+  {
+   "type": "Lamp",
+   "label": "Lamp.9",
+   "pos": [
+    80,
+    59.5
+   ],
+   "facing": 0,
+   "tint": "TarpOrange",
+   "note": "warm lamp + orange tarp = breadcrumb on the spine"
+  },
+  {
+   "type": "Lamp",
+   "label": "Lamp.10",
+   "pos": [
+    88,
+    52.5
+   ],
+   "facing": 0,
+   "tint": "TarpOrange",
+   "note": "warm lamp + orange tarp = breadcrumb on the spine"
+  },
+  {
+   "type": "Lamp",
+   "label": "Lamp.11",
+   "pos": [
+    96.4,
+    49
+   ],
+   "facing": 0,
+   "tint": "TarpOrange",
+   "note": "warm lamp + orange tarp = breadcrumb on the spine"
+  },
+  {
+   "type": "Lamp",
+   "label": "Lamp.12",
+   "pos": [
+    96.4,
+    41
+   ],
+   "facing": 0,
+   "tint": "TarpOrange",
+   "note": "warm lamp + orange tarp = breadcrumb on the spine"
+  },
+  {
+   "type": "Lamp",
+   "label": "Lamp.13",
+   "pos": [
+    101,
+    39.5
+   ],
+   "facing": 0,
+   "tint": "TarpOrange",
+   "note": "warm lamp + orange tarp = breadcrumb on the spine"
+  },
+  {
+   "type": "Lamp",
+   "label": "Lamp.14",
+   "pos": [
+    105.5,
+    36.5
+   ],
+   "facing": 0,
+   "tint": "TarpOrange",
+   "note": "warm lamp + orange tarp = breadcrumb on the spine"
+  },
+  {
+   "type": "Lamp",
+   "label": "Lamp.15",
+   "pos": [
+    108,
+    30
+   ],
+   "facing": 0,
+   "tint": "TarpOrange",
+   "note": "warm lamp + orange tarp = breadcrumb on the spine"
+  },
+  {
+   "type": "Lamp",
+   "label": "Lamp.16",
+   "pos": [
+    108,
+    20
+   ],
+   "facing": 0,
+   "tint": "TarpOrange",
+   "note": "warm lamp + orange tarp = breadcrumb on the spine"
+  }
+ ]
+}

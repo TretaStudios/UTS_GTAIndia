@@ -1,0 +1,3 @@
+[
+  { "Name": "Raid_Intro", "Speaker": "Bhai", "Line": "Police ne adda gher liya! Van tak pahunchna hai — chal, mere saath!", "Duration": 0, "NextRow": "None", "Choices": [], "EventTag": "Raid_Start", "Voice": "/Game/Main/Audio/VO/Bhai/Raid_Intro.Raid_Intro" }
+]

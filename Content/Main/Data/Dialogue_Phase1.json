@@ -1,0 +1,19 @@
+[
+  { "Name": "Bhai_01", "Speaker": "Bhai", "Line": "Aa gaya, Bihari? Kaam ki baat sun.", "Duration": 0, "NextRow": "Bhai_02", "Choices": [], "EventTag": "None", "Voice": "/Game/Main/Audio/VO/Bhai/Bhai_01.Bhai_01" },
+  { "Name": "Bhai_02", "Speaker": "Bhai", "Line": "Kirana wala Gupta do hafte se hafta nahi de raha.", "Duration": 0, "NextRow": "Bhai_03", "Choices": [], "EventTag": "None", "Voice": "/Game/Main/Audio/VO/Bhai/Bhai_02.Bhai_02" },
+  { "Name": "Bhai_03", "Speaker": "Bhai", "Line": "Jaa, ₹2000 leke aa. Pyaar se de toh theek… warna tu samajhdaar hai.", "Duration": 0, "NextRow": "None", "Choices": [], "EventTag": "Mission_AcceptHafta", "Voice": "/Game/Main/Audio/VO/Bhai/Bhai_03.Bhai_03" },
+  { "Name": "Bhai_Idle", "Speaker": "Bhai", "Line": "Abhi tak yahin hai? Jaa, Gupta ke paas!", "Duration": 0, "NextRow": "None", "Choices": [], "EventTag": "None", "Voice": "/Game/Main/Audio/VO/Bhai/Bhai_Idle.Bhai_Idle" },
+
+  { "Name": "Shop_01", "Speaker": "Gupta", "Line": "Haan bhai, kya chahiye?", "Duration": 0, "NextRow": "None",
+    "Choices": [ { "Text": "Pyaar se maango", "NextRow": "Shop_P1" }, { "Text": "Dhamkao", "NextRow": "Shop_T1" } ], "EventTag": "None", "Voice": "/Game/Main/Audio/VO/Gupta/Shop_01.Shop_01" },
+  { "Name": "Shop_P1", "Speaker": "Tu", "Line": "Gupta ji, Bhai ka hafta de do. Jhanjhat kyun karna?", "Duration": 0, "NextRow": "Shop_P2", "Choices": [], "EventTag": "None", "Voice": "/Game/Main/Audio/VO/Player/Shop_P1.Shop_P1" },
+  { "Name": "Shop_P2", "Speaker": "Gupta", "Line": "Kaunsa Bhai? Ek paisa nahi milega. Nikal!", "Duration": 0, "NextRow": "None", "Choices": [], "EventTag": "Shop_Refused", "Voice": "/Game/Main/Audio/VO/Gupta/Shop_P2.Shop_P2" },
+  { "Name": "Shop_T1", "Speaker": "Tu", "Line": "Hafta nikaal, warna dukaan nahi bachegi!", "Duration": 0, "NextRow": "Shop_T2", "Choices": [], "EventTag": "None", "Voice": "/Game/Main/Audio/VO/Player/Shop_T1.Shop_T1" },
+  { "Name": "Shop_T2", "Speaker": "Gupta", "Line": "Dhamki deta hai? Chhotu, Raju — maaro isko!", "Duration": 0, "NextRow": "None", "Choices": [], "EventTag": "Shop_Refused", "Voice": "/Game/Main/Audio/VO/Gupta/Shop_T2.Shop_T2" },
+  { "Name": "Shop_Surrender", "Speaker": "Gupta", "Line": "Bas, bas! Mat maar… le, ₹2000.", "Duration": 0, "NextRow": "None", "Choices": [], "EventTag": "Hafta_Collected", "Voice": "/Game/Main/Audio/VO/Gupta/Shop_Surrender.Shop_Surrender" },
+  { "Name": "Shop_Idle", "Speaker": "Gupta", "Line": "Aur kya chahiye ab? Jaa yahan se…", "Duration": 0, "NextRow": "None", "Choices": [], "EventTag": "None", "Voice": "/Game/Main/Audio/VO/Gupta/Shop_Idle.Shop_Idle" },
+
+  { "Name": "Bhai_R1", "Speaker": "Bhai", "Line": "Shabaash. Pehla kaam, saaf kaam.", "Duration": 0, "NextRow": "Bhai_R2", "Choices": [], "EventTag": "None", "Voice": "/Game/Main/Audio/VO/Bhai/Bhai_R1.Bhai_R1" },
+  { "Name": "Bhai_R2", "Speaker": "Bhai", "Line": "Ye rakh — ab iski zaroorat padegi.", "Duration": 0, "NextRow": "Bhai_R3", "Choices": [], "EventTag": "None", "Voice": "/Game/Main/Audio/VO/Bhai/Bhai_R2.Bhai_R2" },
+  { "Name": "Bhai_R3", "Speaker": "Bhai", "Line": "Aaj raat kuch bada hone wala hai.", "Duration": 0, "NextRow": "None", "Choices": [], "EventTag": "Mission_HaftaComplete", "Voice": "/Game/Main/Audio/VO/Bhai/Bhai_R3.Bhai_R3" }
+]
