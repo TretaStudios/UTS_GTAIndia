@@ -31,10 +31,10 @@
 
 namespace
 {
-	constexpr float GThinkInterval = 0.1f; // 10 Hz like every NPC brain (plan section 5)
+	constexpr float GGangThinkInterval = 0.1f; // 10 Hz like every NPC brain (plan section 5)
 	constexpr float GPunchRange = 170.f;   // same reach as the civilian self-defense swing
 
-	float RandIn(const FVector2D& Range)
+	float GangRandIn(const FVector2D& Range)
 	{
 		return FMath::FRandRange(Range.X, FMath::Max(Range.X, Range.Y));
 	}
@@ -92,7 +92,7 @@ void AHVGangAIController::OnPossess(APawn* InPawn)
 		}
 	}
 	// BP equivalent: "Set Timer by Event" (looping) -> Think.
-	GetWorldTimerManager().SetTimer(ThinkTimer, this, &AHVGangAIController::Think, GThinkInterval, true, FMath::FRandRange(0.f, GThinkInterval));
+	GetWorldTimerManager().SetTimer(ThinkTimer, this, &AHVGangAIController::Think, GGangThinkInterval, true, FMath::FRandRange(0.f, GGangThinkInterval));
 }
 
 void AHVGangAIController::OnUnPossess()
@@ -207,7 +207,7 @@ bool AHVGangAIController::FindRespawnPoint(FVector& OutLocation, FRotator& OutRo
 
 	for (int32 Try = 0; Try < FMath::Max(1, T->RespawnTries); ++Try)
 	{
-		const float Dist = RandIn(T->RespawnDistance);
+		const float Dist = GangRandIn(T->RespawnDistance);
 		const FVector Dir = Back.RotateAngleAxis(FMath::FRandRange(-60.f, 60.f), FVector::UpVector);
 		FNavLocation NavLoc;
 		if (!Nav->ProjectPointToNavigation(Player->GetActorLocation() + Dir * Dist, NavLoc, FVector(300.f, 300.f, 500.f)))
@@ -487,7 +487,7 @@ void AHVGangAIController::Think()
 		else
 		{
 			SetGangState(EHVGangState::Hunt);
-			TickHunt(GThinkInterval);
+			TickHunt(GGangThinkInterval);
 			return;
 		}
 	}
@@ -540,12 +540,12 @@ void AHVGangAIController::ThinkFollower(float Now)
 	{
 		// Cover fight with cover searched around the PLAYER (allies stay at your side).
 		ShooterBrain->SetSearchAnchor(Player, T->CoverNearPlayerRadius);
-		TickGunFight(GThinkInterval, FightTarget.Get());
+		TickGunFight(GGangThinkInterval, FightTarget.Get());
 		WatchPlayerForCoverFire();
 	}
 	else
 	{
-		TickFollow(GThinkInterval);
+		TickFollow(GGangThinkInterval);
 	}
 }
 
@@ -565,7 +565,7 @@ void AHVGangAIController::ThinkGuard(float Now)
 	{
 		SetGangState(EHVGangState::Fight);
 		ShooterBrain->SetSearchAnchorPoint(Anchor, T->GuardCoverRadius);
-		TickGunFight(GThinkInterval, Target);
+		TickGunFight(GGangThinkInterval, Target);
 		return;
 	}
 	if (GangState == EHVGangState::Fight)
@@ -600,7 +600,7 @@ void AHVGangAIController::BeginEscort(AActor* Leader, int32 Index, int32 Count)
 	EscortIndex = Index;
 	EscortCount = FMath::Max(1, Count);
 	EscortSideSign = (Index % 2 == 0) ? -1.f : 1.f; // guards alternate left / right of Bhai
-	EscortStartTime = GetWorld()->GetTimeSeconds() + (Index + 1) * RandIn(T->EscortStagger); // staggered: nobody in front of him
+	EscortStartTime = GetWorld()->GetTimeSeconds() + (Index + 1) * GangRandIn(T->EscortStagger); // staggered: nobody in front of him
 	bEscortActive = true;
 	bPostFromEscort = false;
 	// Not hunting the player: the caller filters those. A fight already running keeps going (ThinkGuard resumes the escort after).
@@ -1007,7 +1007,7 @@ void AHVGangAIController::TryShoot(float Now, bool bIgnoreSight)
 	if (--BurstLeft <= 0)
 	{
 		BurstLeft = FMath::RandRange(T->BurstShots.X, FMath::Max(T->BurstShots.X, T->BurstShots.Y));
-		NextShotTime = Now + RandIn(T->BurstPause);
+		NextShotTime = Now + GangRandIn(T->BurstPause);
 	}
 	else
 	{
